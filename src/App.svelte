@@ -30,7 +30,7 @@
         untrack(() => bars.forEach((b) => b.reset()));
     });
 
-    let selected = $state(0); // 表示中のパターン
+    let selected = $state(1); // 表示中のパターン
     const bar = $derived(bars[selected]);
 </script>
 
